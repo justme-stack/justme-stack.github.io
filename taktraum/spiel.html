@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Spiel – Prototyp</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0f1115; overflow: hidden; }
+      #spiel { position: relative; width: 100vw; height: 100vh; }
+      .laden { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; font: 18px/1.6 system-ui; color: #cbd5e1; }
+      .wahl { position: absolute; inset: 0; background: #0b0d12dd; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; font: 15px system-ui; color: #e5e7eb; z-index: 5; }
+      .wahl-kopf { font-size: 22px; }
+      .wahl-karten { display: flex; gap: 16px; }
+      .wahl-karte { width: 240px; background: #171a22; border: 1px solid #334155; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+      .wahl-name { font-weight: 600; word-break: break-all; }
+      .wahl-daten { color: #94a3b8; font-size: 13px; line-height: 1.5; }
+      .wahl button { padding: 9px 12px; border: 0; border-radius: 8px; font: 600 14px system-ui; cursor: pointer; }
+      .wahl .hoeren { background: #334155; color: #e5e7eb; }
+      .wahl .nehmen { background: #7c3aed; color: #fff; }
+      body.im-minispiel .fest-unten { display: none !important; }      /* Regler unten links nicht ueber dem Minispiel */
+      .aufgabe-buehne { position: absolute; inset: 0; z-index: 4; background: #0b0d12; }
+      .midi-liste { display: flex; flex-direction: column; gap: 8px; max-height: 60vh; overflow: auto; width: min(760px, 92vw); }
+      .midi-zeile { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; background: #171a22; border: 1px solid #334155; border-radius: 10px; padding: 10px 12px; }
+      .wahl .auslassen { background: transparent; color: #94a3b8; border: 1px solid #334155; }
+      /* Handy (Klasse .mobil aus src/spiel/geraet.js) */
+      .mobil .wahl { justify-content: flex-start; padding: 60px 10px 16px; gap: 12px; overflow: auto; box-sizing: border-box; }
+      .mobil .wahl-kopf { font-size: 17px; text-align: center; }
+      .mobil .wahl-karten { flex-direction: column; gap: 10px; width: 100%; align-items: center; }
+      .mobil .wahl-karte { width: min(340px, 92vw); box-sizing: border-box; }
+      .mobil .midi-liste { max-height: none; }
+      .mobil #zurueck-taktraum, .mobil #songliste-knopf { font-size: 13px !important; padding: 5px 10px !important; }
+      .mobil #songliste-knopf { left: 112px !important; }
+    </style>
+    <script type="module" crossorigin src="/taktraum/assets/spiel-BBZWHg9_.js"></script>
+    <link rel="modulepreload" crossorigin href="/taktraum/assets/OrbitControls-C109Xm_f.js">
+  <link rel="manifest" href="/taktraum/manifest.webmanifest"><link rel="apple-touch-icon" href="/taktraum/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="D&amp;B"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f1115"></head>
+  <body>
+    <a id="zurueck-taktraum" href="./index.html" title="Spiel schließen" style="position:fixed;left:12px;top:10px;z-index:50;color:#f1f5f9;font:600 14px system-ui;text-decoration:none;background:#0f1115e6;border:2px solid #64748b;padding:6px 14px;border-radius:10px">✕ Schließen</a>
+    <button id="songliste-knopf" title="Alle Songs aus dem Spiel" style="position:fixed;left:140px;top:10px;z-index:50;color:#f1f5f9;font:600 14px system-ui;background:#0f1115e6;border:2px solid #64748b;padding:6px 14px;border-radius:10px;cursor:pointer">🎵 Songs</button>
+    <div id="spiel"></div>
+  </body>
+</html>
