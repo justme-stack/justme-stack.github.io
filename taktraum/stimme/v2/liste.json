@@ -1,0 +1,1908 @@
+{
+ "version": 2,
+ "hinweis": "Stimme-Kachel: Woerter und Sprueche (Suno, geschnitten). art = ruhig/kraft/rezept, b = Formteil a/h/r/x, n = Wortzahl, d = Dauer je Stimme in s; gespraech = Zwiegespraech in Reihenfolge",
+ "teile": [
+  {
+   "id": "takt",
+   "text": "Takt",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.502,
+    "weiblich": 0.312
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "im_takt",
+   "text": "Im Takt",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.622,
+    "weiblich": 0.642
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "takt_fuer_takt",
+   "text": "Takt für Takt",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.962,
+    "weiblich": 0.812
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "aus_dem_takt",
+   "text": "Aus dem Takt",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.922,
+    "weiblich": 0.772
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "raum",
+   "text": "Raum",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.672,
+    "weiblich": 0.382
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "raum_und_zeit",
+   "text": "Raum und Zeit",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 0.892,
+    "weiblich": 0.882
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "ein_leerer_raum",
+   "text": "Ein leerer Raum",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 1.012,
+    "weiblich": 1.202
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "raum_zum_atmen",
+   "text": "Raum zum Atmen",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 1.052,
+    "weiblich": 1.182
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "traum",
+   "text": "Traum",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.372,
+    "weiblich": 0.382
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "im_traum",
+   "text": "Im Traum",
+   "b": "a",
+   "n": 2,
+   "d": {
+    "maennlich": 0.612,
+    "weiblich": 0.492
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "nur_ein_traum",
+   "text": "Nur ein Traum",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 1.072,
+    "weiblich": 0.662
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "traum_ohne_ende",
+   "text": "Traum ohne Ende",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 1.222,
+    "weiblich": 1.572
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "taktraum",
+   "text": "Taktraum",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 1.012,
+    "weiblich": 0.532
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "willkommen_im_taktraum",
+   "text": "Willkommen im Taktraum",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 2.002,
+    "weiblich": 1.232
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "taktraum_ruft",
+   "text": "Taktraum ruft",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.932,
+    "weiblich": 1.602
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "puls",
+   "text": "Puls",
+   "b": "a",
+   "n": 1,
+   "d": {
+    "maennlich": 0.482,
+    "weiblich": 0.762
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "spuer_den_puls",
+   "text": "Spür den Puls",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 1.822,
+    "weiblich": 1.072
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "puls_der_nacht",
+   "text": "Puls der Nacht",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.702,
+    "weiblich": 1.072
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "herz",
+   "text": "Herz",
+   "b": "a",
+   "n": 1,
+   "d": {
+    "maennlich": 0.662,
+    "weiblich": 0.392
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "herz_schlaegt_weiter",
+   "text": "Herz schlägt weiter",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.302,
+    "weiblich": 0.872
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "hoer_dein_herz",
+   "text": "Hör dein Herz",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 1.212,
+    "weiblich": 1.002
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "atem",
+   "text": "Atem",
+   "b": "a",
+   "n": 1,
+   "d": {
+    "maennlich": 0.852,
+    "weiblich": 1.092
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "atem_anhalten",
+   "text": "Atem anhalten",
+   "b": "a",
+   "n": 2,
+   "d": {
+    "maennlich": 0.972,
+    "weiblich": 0.762
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "ein_atemzug",
+   "text": "Ein Atemzug",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.912,
+    "weiblich": 0.642
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "tief_atmen",
+   "text": "Tief atmen",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 1.302,
+    "weiblich": 1.242
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "welle",
+   "text": "Welle",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.732,
+    "weiblich": 0.882
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "welle_um_welle",
+   "text": "Welle um Welle",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.212,
+    "weiblich": 0.942
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "auf_der_welle",
+   "text": "Auf der Welle",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.632,
+    "weiblich": 0.832
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "stille",
+   "text": "Stille",
+   "b": "a",
+   "n": 1,
+   "d": {
+    "maennlich": 0.702,
+    "weiblich": 0.762
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "in_der_stille",
+   "text": "In der Stille",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 1.152,
+    "weiblich": 1.462
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "stille_vor_dem_sturm",
+   "text": "Stille vor dem Sturm",
+   "b": "a",
+   "n": 4,
+   "d": {
+    "maennlich": 1.182,
+    "weiblich": 1.532
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "nacht",
+   "text": "Nacht",
+   "b": "a",
+   "n": 1,
+   "d": {
+    "maennlich": 0.382,
+    "weiblich": 0.302
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "die_nacht_ist_lang",
+   "text": "Die Nacht ist lang",
+   "b": "r",
+   "n": 4,
+   "d": {
+    "maennlich": 1.112,
+    "weiblich": 0.902
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "tief_in_der_nacht",
+   "text": "Tief in der Nacht",
+   "b": "a",
+   "n": 4,
+   "d": {
+    "maennlich": 0.832,
+    "weiblich": 1.372
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "sterne",
+   "text": "Sterne",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.582,
+    "weiblich": 0.852
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "zu_den_sternen",
+   "text": "Zu den Sternen",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.812,
+    "weiblich": 1.202
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "sterne_zaehlen",
+   "text": "Sterne zählen",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.922,
+    "weiblich": 1.742
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "licht",
+   "text": "Licht",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.412,
+    "weiblich": 1.042
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "licht_an",
+   "text": "Licht an",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.662,
+    "weiblich": 0.922
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "licht_aus",
+   "text": "Licht aus",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.682,
+    "weiblich": 0.662
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "ins_licht",
+   "text": "Ins Licht",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.562,
+    "weiblich": 1.432
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "schlag",
+   "text": "Schlag",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.862,
+    "weiblich": 0.642
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "schlag_auf_schlag",
+   "text": "Schlag auf Schlag",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.292,
+    "weiblich": 0.892
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "der_erste_schlag",
+   "text": "Der erste Schlag",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 1.332,
+    "weiblich": 0.762
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "groove",
+   "text": "Groove",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.912,
+    "weiblich": 0.542
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "im_groove",
+   "text": "Im Groove",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.072,
+    "weiblich": 0.792
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "halt_den_groove",
+   "text": "Halt den Groove",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.772,
+    "weiblich": 1.452
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "bass",
+   "text": "Bass",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.332,
+    "weiblich": 0.412
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "mehr_bass",
+   "text": "Mehr Bass",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.542,
+    "weiblich": 0.642
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "bass_drauf",
+   "text": "Bass drauf",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "weiblich": 0.652
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "klang",
+   "text": "Klang",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.362,
+    "weiblich": 0.462
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "klang_im_raum",
+   "text": "Klang im Raum",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 0.772,
+    "weiblich": 0.982
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "nur_klang",
+   "text": "Nur Klang",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.512,
+    "weiblich": 0.842
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "funke",
+   "text": "Funke",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.482,
+    "weiblich": 0.552
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "ein_funke_genuegt",
+   "text": "Ein Funke genügt",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 0.952,
+    "weiblich": 1.172
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "funken_fliegen",
+   "text": "Funken fliegen",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.862,
+    "weiblich": 1.152
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "tief",
+   "text": "Tief",
+   "b": "r",
+   "n": 1,
+   "d": {
+    "maennlich": 0.452,
+    "weiblich": 0.522
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "tiefer",
+   "text": "Tiefer",
+   "b": "r",
+   "n": 1,
+   "d": {
+    "maennlich": 0.472,
+    "weiblich": 0.562
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "tief_unten",
+   "text": "Tief unten",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.732,
+    "weiblich": 0.782
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "geh_tiefer",
+   "text": "Geh tiefer",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.652,
+    "weiblich": 0.712
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "langsam",
+   "text": "Langsam",
+   "b": "r",
+   "n": 1,
+   "d": {
+    "maennlich": 0.542,
+    "weiblich": 0.672
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "ganz_langsam",
+   "text": "Ganz langsam",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.802,
+    "weiblich": 1.072
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "langsam_runter",
+   "text": "Langsam runter",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.682,
+    "weiblich": 0.922
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "zurueck",
+   "text": "Zurück",
+   "b": "r",
+   "n": 1,
+   "d": {
+    "maennlich": 0.542,
+    "weiblich": 0.872
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "zurueck_zum_anfang",
+   "text": "Zurück zum Anfang",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 1.052,
+    "weiblich": 1.062
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "komm_zurueck",
+   "text": "Komm zurück",
+   "b": "r",
+   "n": 2,
+   "d": {
+    "maennlich": 0.542,
+    "weiblich": 1.012
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "echo",
+   "text": "Echo",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.362,
+    "weiblich": 0.472
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "nur_ein_echo",
+   "text": "Nur ein Echo",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 0.742,
+    "weiblich": 0.792
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "echo_im_raum",
+   "text": "Echo im Raum",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 1.362,
+    "weiblich": 0.702
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "kreis",
+   "text": "Kreis",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.562,
+    "weiblich": 0.702
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "der_kreis_schliesst_sich",
+   "text": "Der Kreis schließt sich",
+   "b": "r",
+   "n": 4,
+   "d": {
+    "weiblich": 1.462
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "im_kreis",
+   "text": "Im Kreis",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 0.802
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "zeit",
+   "text": "Zeit",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.482,
+    "weiblich": 0.532
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "keine_zeit",
+   "text": "Keine Zeit",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.722,
+    "weiblich": 0.542
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "zeit_steht_still",
+   "text": "Zeit steht still",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 0.912,
+    "weiblich": 1.352
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "zeitraum",
+   "text": "Zeitraum",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.542,
+    "weiblich": 0.742
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "jetzt",
+   "text": "Jetzt",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.372,
+    "weiblich": 0.622
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "genau_jetzt",
+   "text": "Genau jetzt",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.622,
+    "weiblich": 1.532
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "jetzt_los",
+   "text": "Jetzt los",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.802,
+    "weiblich": 0.562
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "nicht_jetzt",
+   "text": "Nicht jetzt",
+   "b": "a",
+   "n": 2,
+   "d": {
+    "maennlich": 0.602,
+    "weiblich": 0.722
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "noch",
+   "text": "Noch",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.332,
+    "weiblich": 0.922
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "noch_einmal",
+   "text": "Noch einmal",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.592,
+    "weiblich": 1.142
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "noch_mal_von_vorn",
+   "text": "Noch mal von vorn",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "maennlich": 0.792,
+    "weiblich": 1.202
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "eins_zwei_drei_vier",
+   "text": "Eins, zwei, drei, vier",
+   "b": "a",
+   "n": 4,
+   "d": {
+    "maennlich": 1.862,
+    "weiblich": 1.442
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "von_vorn",
+   "text": "Von vorn",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 0.542
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "a_tempo",
+   "text": "A tempo",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 0.932
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "da_capo",
+   "text": "Da capo",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.572,
+    "weiblich": 0.552
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "bis_zum_ende",
+   "text": "Bis zum Ende",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 0.592,
+    "weiblich": 1.092
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "und_los",
+   "text": "Und los",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.492,
+    "weiblich": 0.492
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "am_anfang_war_rhythmus",
+   "text": "Am Anfang war Rhythmus",
+   "b": "a",
+   "n": 4,
+   "d": {
+    "maennlich": 1.202,
+    "weiblich": 1.272
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "alles_ist_rhythmus",
+   "text": "Alles ist Rhythmus",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.932,
+    "weiblich": 0.992
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "ohne_musik_irrtum",
+   "text": "Ohne Musik: Irrtum",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.792,
+    "weiblich": 2.302
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "wechsel_ist_bestaendig",
+   "text": "Wechsel ist beständig",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.122,
+    "weiblich": 1.412
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "leben_ist_traum",
+   "text": "Leben ist Traum",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 0.822,
+    "weiblich": 1.312
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "alles_fliesst",
+   "text": "Alles fließt",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.772,
+    "weiblich": 1.612
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "die_zeit_flieht",
+   "text": "Die Zeit flieht",
+   "b": "r",
+   "n": 3,
+   "d": {
+    "maennlich": 0.852,
+    "weiblich": 1.012
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "nutze_den_tag",
+   "text": "Nutze den Tag",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 0.742,
+    "weiblich": 0.982
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "im_anfang_war_der_rhythmus",
+   "text": "Im Anfang war der Rhythmus",
+   "b": "a",
+   "n": 5,
+   "d": {
+    "maennlich": 1.032,
+    "weiblich": 2.532
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "das_leben_ist_ein_traum",
+   "text": "Das Leben ist ein Traum",
+   "b": "r",
+   "n": 5,
+   "d": {
+    "maennlich": 0.882,
+    "weiblich": 1.602
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "der_wechsel_allein_ist_bestaendig",
+   "text": "Der Wechsel allein ist beständig",
+   "b": "x",
+   "n": 5,
+   "d": {
+    "maennlich": 1.452,
+    "weiblich": 1.582
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "alles_fliesst_nichts_bleibt",
+   "text": "Alles fließt, nichts bleibt",
+   "b": "r",
+   "n": 4,
+   "d": {
+    "maennlich": 1.422,
+    "weiblich": 1.882
+   },
+   "art": "ruhig"
+  },
+  {
+   "id": "k_los_jetzt",
+   "text": "Los jetzt!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.852,
+    "weiblich": 0.842
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_jetzt",
+   "text": "Jetzt!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.712,
+    "weiblich": 0.732
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_hoch",
+   "text": "Hoch!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.912,
+    "weiblich": 0.792
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_lauter",
+   "text": "Lauter!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 1.042,
+    "weiblich": 0.982
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_mehr",
+   "text": "Mehr!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.892,
+    "weiblich": 0.742
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_weiter",
+   "text": "Weiter!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.972,
+    "weiblich": 1.002
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_schneller",
+   "text": "Schneller!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 1.042,
+    "weiblich": 0.952
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_druck",
+   "text": "Druck!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.912,
+    "weiblich": 0.592
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_volle_kraft",
+   "text": "Volle Kraft!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.212,
+    "weiblich": 0.972
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_gib_alles",
+   "text": "Gib alles!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.222,
+    "weiblich": 0.782
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_haende_hoch",
+   "text": "Hände hoch!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.152,
+    "weiblich": 0.662
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_spring",
+   "text": "Spring!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.992,
+    "weiblich": 0.672
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_halt_dich_fest",
+   "text": "Halt dich fest!",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.292,
+    "weiblich": 0.782
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_kein_zurueck",
+   "text": "Kein Zurück!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.182,
+    "weiblich": 0.732
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_nicht_aufhoeren",
+   "text": "Nicht aufhören!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.312,
+    "weiblich": 1.372
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_bis_zum_anschlag",
+   "text": "Bis zum Anschlag!",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.482,
+    "weiblich": 1.502
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_feuer_frei",
+   "text": "Feuer frei!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.362,
+    "weiblich": 1.232
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_auf_die_eins",
+   "text": "Auf die Eins!",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.532,
+    "weiblich": 1.152
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_bass_rein",
+   "text": "Bass rein!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.182,
+    "weiblich": 0.952
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_wach_auf",
+   "text": "Wach auf!",
+   "b": "a",
+   "n": 2,
+   "d": {
+    "maennlich": 0.802,
+    "weiblich": 0.942
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_hoerst_du_das",
+   "text": "Hörst du das?",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 1.062,
+    "weiblich": 0.512
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_spuerst_du_das",
+   "text": "Spürst du das?",
+   "b": "a",
+   "n": 3,
+   "d": {
+    "maennlich": 1.182,
+    "weiblich": 0.792
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_das_ist_es",
+   "text": "Das ist es!",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.102,
+    "weiblich": 1.202
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_genau_so",
+   "text": "Genau so!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.282,
+    "weiblich": 0.982
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_ja",
+   "text": "Ja!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.782,
+    "weiblich": 0.952
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_nochmal",
+   "text": "Nochmal!",
+   "b": "h",
+   "n": 1,
+   "d": {
+    "maennlich": 0.992,
+    "weiblich": 0.982
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_noch_lauter",
+   "text": "Noch lauter!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.132,
+    "weiblich": 1.182
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_gas_geben",
+   "text": "Gas geben!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.052,
+    "weiblich": 1.192
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_komm_schon",
+   "text": "Komm schon!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 0.962,
+    "weiblich": 1.042
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_mach_laerm",
+   "text": "Mach Lärm!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.062,
+    "weiblich": 1.052
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_jetzt_erst_recht",
+   "text": "Jetzt erst recht!",
+   "b": "h",
+   "n": 3,
+   "d": {
+    "maennlich": 1.242,
+    "weiblich": 1.252
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_volle_energie",
+   "text": "Volle Energie!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.232,
+    "weiblich": 0.952
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_durchstarten",
+   "text": "Durchstarten!",
+   "b": "a",
+   "n": 1,
+   "d": {
+    "maennlich": 1.182,
+    "weiblich": 1.152
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_keine_pause",
+   "text": "Keine Pause!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.252,
+    "weiblich": 1.342
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_ab_geht_s",
+   "text": "Ab geht's!",
+   "b": "h",
+   "n": 2,
+   "d": {
+    "maennlich": 1.142,
+    "weiblich": 1.062
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_lass_es_jetzt_richtig_krachen",
+   "text": "Lass es jetzt richtig krachen!",
+   "b": "h",
+   "n": 5,
+   "d": {
+    "maennlich": 1.732,
+    "weiblich": 2.032
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "k_das_hier_ist_unser_moment",
+   "text": "Das hier ist unser Moment!",
+   "b": "a",
+   "n": 5,
+   "d": {
+    "maennlich": 1.612,
+    "weiblich": 1.792
+   },
+   "art": "kraft"
+  },
+  {
+   "id": "r_spaghetti_alla_carbonara",
+   "text": "Spaghetti alla Carbonara!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.642,
+    "weiblich": 1.542
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_niente_panna",
+   "text": "Niente panna!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.842,
+    "weiblich": 1.202
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_keine_sahne",
+   "text": "Keine Sahne!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.092,
+    "weiblich": 1.362
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_guanciale_bitte",
+   "text": "Guanciale, bitte!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.432,
+    "weiblich": 1.512
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_kein_speck_guanciale",
+   "text": "Kein Speck. Guanciale!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.792,
+    "weiblich": 2.042
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_pecorino_romano",
+   "text": "Pecorino Romano!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.312,
+    "weiblich": 1.472
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_frische_eier",
+   "text": "Frische Eier!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.452,
+    "weiblich": 1.332
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_solo_tuorli",
+   "text": "Solo tuorli!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.202,
+    "weiblich": 1.502
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_pepe_nero",
+   "text": "Pepe nero!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.112,
+    "weiblich": 1.262
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_schwarzer_pfeffer",
+   "text": "Schwarzer Pfeffer!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.822,
+    "weiblich": 1.652
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_acqua_salata",
+   "text": "Acqua salata!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.732,
+    "weiblich": 1.652
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_al_dente_per_favore",
+   "text": "Al dente, per favore!",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "maennlich": 2.372,
+    "weiblich": 1.922
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_guanciale_knusprig",
+   "text": "Guanciale knusprig!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.672,
+    "weiblich": 1.712
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_senza_aglio",
+   "text": "Senza aglio!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.292,
+    "weiblich": 1.552
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_kein_knoblauch",
+   "text": "Kein Knoblauch!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.572,
+    "weiblich": 1.352
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_fuoco_spento",
+   "text": "Fuoco spento!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.362,
+    "weiblich": 1.472
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_herd_aus",
+   "text": "Herd aus!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.332,
+    "weiblich": 1.412
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_mantecare",
+   "text": "Mantecare!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 1.332,
+    "weiblich": 1.342
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_schnell_ruehren",
+   "text": "Schnell rühren!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.232,
+    "weiblich": 1.432
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_un_po_d_acqua",
+   "text": "Un po' d'acqua!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.352,
+    "weiblich": 1.152
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_cremig_nicht_ruehrei",
+   "text": "Cremig, nicht Rührei!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 2.862,
+    "weiblich": 2.982
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_mamma_mia",
+   "text": "Mamma mia!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.152,
+    "weiblich": 1.362
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_buon_appetito",
+   "text": "Buon appetito!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.532,
+    "weiblich": 1.542
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_perfetto",
+   "text": "Perfetto!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 1.412,
+    "weiblich": 1.372
+   },
+   "art": "rezept"
+  },
+  {
+   "id": "r_basta",
+   "text": "Basta!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 1.072,
+    "weiblich": 0.542
+   },
+   "art": "rezept"
+  }
+ ],
+ "gespraech": [
+  {
+   "id": "g01",
+   "text": "Amore, kochst du heute?",
+   "stimme": "weiblich",
+   "datei": "weiblich_g01.wav",
+   "dauer": 1.062
+  },
+  {
+   "id": "g02",
+   "text": "Carbonara. Nur für dich.",
+   "stimme": "maennlich",
+   "datei": "maennlich_g02.wav",
+   "dauer": 2.042
+  },
+  {
+   "id": "g03",
+   "text": "Aber ohne Sahne, capito?",
+   "stimme": "weiblich",
+   "datei": "weiblich_g03.wav",
+   "dauer": 1.462
+  },
+  {
+   "id": "g04",
+   "text": "Sahne? Mai! Niemals!",
+   "stimme": "maennlich",
+   "datei": "maennlich_g04.wav",
+   "dauer": 2.352
+  },
+  {
+   "id": "g05",
+   "text": "Guanciale, nicht Speck!",
+   "stimme": "weiblich",
+   "datei": "weiblich_g05.wav",
+   "dauer": 1.722
+  },
+  {
+   "id": "g06",
+   "text": "Lo so, lo so, tesoro.",
+   "stimme": "maennlich",
+   "datei": "maennlich_g06.wav",
+   "dauer": 1.762
+  },
+  {
+   "id": "g07",
+   "text": "Und der Pecorino?",
+   "stimme": "weiblich",
+   "datei": "weiblich_g07.wav",
+   "dauer": 0.982
+  },
+  {
+   "id": "g08",
+   "text": "Frisch gerieben. Tanto.",
+   "stimme": "maennlich",
+   "datei": "maennlich_g08.wav",
+   "dauer": 1.692
+  },
+  {
+   "id": "g09",
+   "text": "Pepe nero… mehr!",
+   "stimme": "weiblich",
+   "datei": "weiblich_g09.wav",
+   "dauer": 1.732
+  },
+  {
+   "id": "g10",
+   "text": "Piano, piano, amore.",
+   "stimme": "maennlich",
+   "datei": "maennlich_g10.wav",
+   "dauer": 1.582
+  },
+  {
+   "id": "g11",
+   "text": "Das Wasser kocht!",
+   "stimme": "weiblich",
+   "datei": "weiblich_g11.wav",
+   "dauer": 1.492
+  },
+  {
+   "id": "g12",
+   "text": "Al dente. Jetzt!",
+   "stimme": "maennlich",
+   "datei": "maennlich_g12.wav",
+   "dauer": 1.122
+  },
+  {
+   "id": "g13",
+   "text": "Herd aus! Schnell rühren!",
+   "stimme": "weiblich",
+   "datei": "weiblich_g13.wav",
+   "dauer": 3.082
+  },
+  {
+   "id": "g14",
+   "text": "Cremig… perfetto.",
+   "stimme": "maennlich",
+   "datei": "maennlich_g14.wav",
+   "dauer": 1.942
+  },
+  {
+   "id": "g15",
+   "text": "Mmh… wie bei Nonna.",
+   "stimme": "weiblich",
+   "datei": "weiblich_g15.wav",
+   "dauer": 2.142
+  },
+  {
+   "id": "g16",
+   "text": "Buon appetito, cara.",
+   "stimme": "maennlich",
+   "datei": "maennlich_g16.wav",
+   "dauer": 3.512
+  }
+ ]
+}

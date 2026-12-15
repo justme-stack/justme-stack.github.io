@@ -1,0 +1,25 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Stimme v2 – Prüfliste</title>
+<style>body{font:15px system-ui;background:#0f1115;color:#e5e7eb;margin:20px}table{border-collapse:collapse}td{padding:4px 10px;border-bottom:1px solid #1e293b}
+button{background:#1e293b;color:#e5e7eb;border:1px solid #475569;border-radius:6px;padding:3px 10px;cursor:pointer}button.weg{opacity:.3}
+input{transform:scale(1.2)}#aus{margin-top:16px;white-space:pre-wrap;background:#111827;padding:10px;border-radius:8px}</style></head><body>
+<h2>Stimme v2 – Prüfliste</h2><p>▶ anhören · Häkchen bei schlechten Schnitten setzen · unten steht dann die Liste zum Kopieren.</p>
+<table id="t"></table><div id="aus">Noch nichts markiert.</div>
+<script>
+const ctx = new AudioContext(), cache = {};
+async function spiel(f){ await ctx.resume(); if(!cache[f]){ const r=await fetch(f); cache[f]=await ctx.decodeAudioData(await r.arrayBuffer()); } const q=ctx.createBufferSource(); q.buffer=cache[f]; q.connect(ctx.destination); q.start(); }
+const schlecht=new Set(), zeige=()=>{document.getElementById("aus").textContent=schlecht.size?[...schlecht].join("\n"):"Noch nichts markiert.";};
+fetch("liste.json").then(r=>r.json()).then(({teile,gespraech=[]})=>{ const t=document.getElementById("t"); let art="";
+  for(const x of teile){ if(x.art!==art){ art=x.art; const h=document.createElement("tr"); h.innerHTML=`<td colspan=4><h3>${{ruhig:"Ruhig",kraft:"Kraft",rezept:"Carbonara"}[art]||art}</h3></td>`; t.append(h); }
+    const tr=document.createElement("tr"); tr.innerHTML=`<td>${x.text}</td><td>${x.b}</td>`;
+    for(const s of ["maennlich","weiblich"]){ const td=document.createElement("td");
+      if(x.d[s]){ const b=document.createElement("button"); b.textContent=`▶ ${s==="maennlich"?"m":"w"} ${x.d[s].toFixed(2)}s`; b.onclick=()=>spiel(`${s}_${x.id}.wav`);
+        const c=document.createElement("input"); c.type="checkbox"; c.onchange=()=>{const k=`${s[0]} ${x.text}`; c.checked?schlecht.add(k):schlecht.delete(k); zeige();}; td.append(b," ",c); }
+      else td.textContent="–"; tr.append(td); }
+    t.append(tr); }
+  const h=document.createElement("tr"); h.innerHTML=`<td colspan=4><h3>Gespräch (in dieser Reihenfolge)</h3><button id="alle">▶ ganzes Gespräch</button></td>`; t.append(h);
+  for(const g of gespraech){ const tr=document.createElement("tr"); tr.innerHTML=`<td>${g.text}</td><td>${g.stimme==="maennlich"?"m":"w"}</td>`; const td=document.createElement("td");
+    const b=document.createElement("button"); b.textContent=`▶ ${g.dauer.toFixed(2)}s`; b.onclick=()=>spiel(g.datei);
+    const c=document.createElement("input"); c.type="checkbox"; c.onchange=()=>{const k=`Gespräch ${g.id} ${g.text}`; c.checked?schlecht.add(k):schlecht.delete(k); zeige();}; td.append(b," ",c); tr.append(td); t.append(tr); }
+  document.getElementById("alle").onclick=async()=>{ for(const g of gespraech){ await spiel(g.datei); await new Promise(r=>setTimeout(r,g.dauer*1000+350)); } };
+});
+</script></body></html>
