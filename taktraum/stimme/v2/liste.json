@@ -1,6 +1,6 @@
 {
  "version": 2,
- "hinweis": "Stimme-Kachel: Woerter und Sprueche (Suno, geschnitten). art = ruhig/kraft/rezept, b = Formteil a/h/r/x, n = Wortzahl, d = Dauer je Stimme in s; gespraech = Zwiegespraech in Reihenfolge",
+ "hinweis": "Stimme-Kachel: Woerter und Sprueche (Suno, geschnitten). art = ruhig/kraft/rezept/bistro (Bistro: Crepes weiblich, Steak frites maennlich), b = Formteil a/h/r/x, n = Wortzahl, d = Dauer je Stimme in s; gespraech = Zwiegespraech in Reihenfolge",
  "teile": [
   {
    "id": "takt",
@@ -1789,6 +1789,463 @@
     "weiblich": 0.542
    },
    "art": "rezept"
+  },
+  {
+   "id": "f_crepes_suzette",
+   "text": "Crêpes Suzette!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 1.042
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_farine_oeufs_lait",
+   "text": "Farine, œufs, lait!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.412
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_mehl_eier_milch",
+   "text": "Mehl, Eier, Milch!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 2.022
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_une_pincee_de_sel",
+   "text": "Une pincée de sel!",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "weiblich": 1.942
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_eine_prise_salz",
+   "text": "Eine Prise Salz!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.762
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_du_beurre_beaucoup_de_beurre",
+   "text": "Du beurre! Beaucoup de beurre!",
+   "b": "x",
+   "n": 5,
+   "d": {
+    "weiblich": 1.872,
+    "maennlich": 1.592
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_butter_butter_butter",
+   "text": "Butter, Butter, Butter!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.412,
+    "maennlich": 1.422
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_fouettez",
+   "text": "Fouettez!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 1.262
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_laissez_reposer",
+   "text": "Laissez reposer!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 1.152,
+    "maennlich": 1.042
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_teig_ruhen_lassen",
+   "text": "Teig ruhen lassen!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.022
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_la_poele_bien_chaude",
+   "text": "La poêle bien chaude!",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "weiblich": 1.952
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_die_pfanne_muss_heiss_sein",
+   "text": "Die Pfanne muss heiß sein!",
+   "b": "x",
+   "n": 5,
+   "d": {
+    "weiblich": 1.512
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_tres_fine_la_crepe",
+   "text": "Très fine, la crêpe!",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "weiblich": 2.012
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_hauchduenn",
+   "text": "Hauchdünn!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 0.962
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_retournez",
+   "text": "Retournez!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 1.162
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_wenden",
+   "text": "Wenden!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 0.892
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_hop_la",
+   "text": "Hop là!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 0.932
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_sucre_et_orange",
+   "text": "Sucre et orange!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.402
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_zucker_und_orange",
+   "text": "Zucker und Orange!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.692
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_grand_marnier",
+   "text": "Grand Marnier!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 1.192
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_flambez",
+   "text": "Flambez!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 1.212
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_flambieren",
+   "text": "Flambieren!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 1.292
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_oh_la_la",
+   "text": "Oh là là!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "weiblich": 1.382,
+    "maennlich": 0.482
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_magnifique",
+   "text": "Magnifique!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "weiblich": 1.172,
+    "maennlich": 0.752
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_c_est_parfait",
+   "text": "C'est parfait!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 0.952,
+    "maennlich": 0.972
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_bon_appetit",
+   "text": "Bon appétit!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "weiblich": 0.582,
+    "maennlich": 0.542
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_steak_frites",
+   "text": "Steak frites!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.822
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_le_steak_saignant",
+   "text": "Le steak, saignant!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 0.972
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_a_point",
+   "text": "À point!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.462
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_bien_cuit_jamais",
+   "text": "Bien cuit? Jamais!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.152
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_durchgebraten_niemals",
+   "text": "Durchgebraten? Niemals!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.432
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_la_poele_tres_tres_chaude",
+   "text": "La poêle, très, très chaude!",
+   "b": "x",
+   "n": 5,
+   "d": {
+    "maennlich": 1.372
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_die_pfanne_glueht",
+   "text": "Die Pfanne glüht!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.052
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_du_sel_du_poivre",
+   "text": "Du sel, du poivre!",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "maennlich": 1.392
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_salz_und_pfeffer",
+   "text": "Salz und Pfeffer!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.322
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_les_frites_deux_fois",
+   "text": "Les frites, deux fois!",
+   "b": "x",
+   "n": 4,
+   "d": {
+    "maennlich": 0.932
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_zweimal_frittieren",
+   "text": "Zweimal frittieren!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.302
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_croustillantes",
+   "text": "Croustillantes!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 1.022
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_knusprig",
+   "text": "Knusprig!",
+   "b": "x",
+   "n": 1,
+   "d": {
+    "maennlich": 0.772
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_sauce_bearnaise",
+   "text": "Sauce béarnaise!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.122
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_echalote_estragon",
+   "text": "Échalote, estragon!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.452
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_schalotten_estragon",
+   "text": "Schalotten, Estragon!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 1.232
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_fleisch_ruhen_lassen",
+   "text": "Fleisch ruhen lassen!",
+   "b": "x",
+   "n": 3,
+   "d": {
+    "maennlich": 1.522
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_ca_gresille",
+   "text": "Ça grésille!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.992
+   },
+   "art": "bistro"
+  },
+  {
+   "id": "f_es_brutzelt",
+   "text": "Es brutzelt!",
+   "b": "x",
+   "n": 2,
+   "d": {
+    "maennlich": 0.932
+   },
+   "art": "bistro"
   }
  ],
  "gespraech": [
